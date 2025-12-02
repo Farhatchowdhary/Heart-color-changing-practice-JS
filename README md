@@ -1,0 +1,53 @@
+# Heart JS Practice
+
+A small interactive project to practice JavaScript and SVG manipulation.  
+Clicking the heart cycles through multiple colors for both fill and stroke.
+
+## Demo
+
+- Click on the heart to see it change colors.
+- Colors cycle through red, blue, pink, orange, and purple.
+
+## Features
+
+- Interactive SVG heart using JavaScript.
+- Changes color on each click.
+- Simple, clean HTML, CSS, and JS structure.
+- Great practice for beginners learning DOM manipulation and event listeners.
+
+## Project Structure
+
+HeartJS-Practice/
+├─ index.html
+├─ css/
+│ └─ style.css
+└─ js/
+└─ index.js
+
+markdown
+Copy code
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- SVG
+
+## How to Run
+
+1. Clone the repository:
+   git clone <your-repo-url>
+
+markdown
+Copy code 2. Open `index.html` in your browser. 3. Click the heart and watch it change colors.
+
+## Future Improvements
+
+- Add animation when the heart changes color.
+- Make the heart smaller or responsive for mobile screens.
+- Add more color options or random colors.
+
+## Author
+
+[Farhat Chowdhary]

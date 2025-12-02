@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: white;
+}
+
+.nav-heart {
+  display: flex;
+  flex-wrap: nowrap;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid black;
+  width: 60%;
+  height: 100%;
+  margin-left: 300px;
+  background-color: beige;
+}
+
+.nav-heart.show {
+  fill: red;
+  stroke: red;
+}
